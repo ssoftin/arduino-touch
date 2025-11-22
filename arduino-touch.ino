@@ -8,7 +8,7 @@ void setup() {
 
 void loop() {
 
-  touch();
+  touch_timeout();
   delay(5);
 }
 
